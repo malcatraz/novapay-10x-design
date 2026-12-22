@@ -25,11 +25,11 @@ does not.
 - Turned the procedure into a reusable skill, `/design-option`, and proved it repeats on a fourth option.
 
 ## Results
-| Option | $/month at 1× | $/month at 10× | What it gives up |
+| Option | $/month at 1× | $/month at 10× | <= $3,000 at 10x |
 |---|---|---|---|
-| (a) Keep the legacy server, bigger | [$...] | [$...] | [still a single point of failure] |
-| (b) Retire it: serverless payouts | [$...] | [$...] | [...] |
-| (c) (b) + a second region | [$...] | [$...] | [...] |
+| (a) Keep the legacy server, bigger | $87.63 | $856.05 | yes (29%) | 
+| (b) Retire it: serverless payouts | $85.51 | $850.35 | yes (28%) |
+| (c) (b) + a second region | $88.41 | $879.32 | yes (29%) |
 
 (copy your numbers from `PRICES-1x-10x.md`; they depend on your region and your assumptions)
 
