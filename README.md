@@ -54,15 +54,15 @@ does not.
 4. The decision record and the one page go to the CTO; the procedure is saved as a skill.
 
 ## What I learned
-- [one thing about designing from a written brief]
-- [one thing about pricing options at 1× and 10×]
-- [one thing about turning a procedure into a skill]
+- Ask before designing. Dana's answers set the 22:00 deadline, the $3,000 budget and the Checkout-only second region.
+- Approve the assumptions before the prices, then challenge the numbers. Ask for the unit price, quantity, math and source.
+- You recommend, the leader decides. That's why your ADRs say "proposed" and list what you give up.
 
 ## Stack
 AWS (Lambda, API Gateway, DynamoDB, EventBridge Scheduler, CloudFront, EC2, Price List) · Python `diagrams` ·
 Claude Code skills · AI agents · Git/GitHub
 
 ---
-[Your name] · [your LinkedIn link]
+Malcolm Walker · https://www.linkedin.com/in/malcatraz/
 
 Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).
